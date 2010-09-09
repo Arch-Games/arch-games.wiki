@@ -43,5 +43,5 @@ When the developer thinks he fixed the bug, check if it works for you and report
 
 h1. See Also
 
-"Bug Reporting Wiki ArchLinux":http://wiki.archlinux.org/index.php/Reporting_Bug_Guidelines
+"Bug Reporting (Arch Wiki)":http://wiki.archlinux.org/index.php/Reporting_Bug_Guidelines
 "How To Report A Bug":http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
