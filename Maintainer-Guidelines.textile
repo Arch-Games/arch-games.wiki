@@ -1,0 +1,85 @@
+h2. Adding a New Package
+
+When you think a package on AUR is worth putting on the repo be sure to check the following points:
+* the package license allows us to distribute the package.
+* check the package and PKGBUILD with namcap
+* if the package is orphan on AUR, adopt it and turn on notification.
+* If it's not an orphan, try to coordinate with the AUR maintainer for future updates.
+* add a comment to the AUR page, that the package is on the Arch-Games repo.
+
+h2. Updating a Existing Package
+
+When you update an package for arch-games as developer, make sure you follow the following steps:
+* if the package won't build, check the upstream bug tracker and inform the AUR maintainer or try to fix it and submit a patch to AUR.
+* check the PKGBUILD with namcap for errors, if there are new dependencies from AUR make sure you add them.
+* check if you can split the package into game and data ( any package ) so we can decrease server storage space.
+
+h2. Moving the Package to the Repo
+
+When the package works scp it to the server.
+
+bq. scp $package user@twilightlair.net:  ( needs new server )
+
+Move the package to the repo directory, where $arch is x86_64 or i686
+
+bq. ssh user@twilightlair.net
+    mv $package /srv/files/arch/games/$arch
+    cd /srv/files/arch/games/$arch
+
+Then add it to the repo
+
+bq. repo-add arch-games.db.tar.gz $package
+
+Then remove the old version
+
+bq. rm $pkgname-$oldversion-$arch.pkg.tar.gz
+
+h2. -any packages
+
+The seperate any/ dir is for package that have `arch=(any)` in the PKGBUILD. Move the any package to the
+move the package to the `any` directory.
+
+bq. mv $package /srv/files/arch/games/any/
+
+then symlink the package to both architectures.
+
+bq. cd /srv/files/arch/games
+    cd i686;      ln -s ../any/$package $package
+    cd ../x86_64; ln -s ../any/$package $package
+
+
+The add the package to the database on both architectures.
+
+bq. repo-add arch-games.db.tar.gz $package
+
+h2. Removing a package completely from the repo
+
+cd to the repo location.
+
+bq. cd /srv/files/arch/games/$ARCH
+
+run repo-remove from the database
+
+bq. repo-remove  arch-games.db.tar.gz $pkgname
+
+then remove the .pkg.tar.gz
+
+bq. rm $pkgname-$version.pkg.tar.gz
+
+h2. Git Repo
+
+How to use git is described in the [[GIT]] wiki.
+
+h2. Developer Tools
+
+The Arch Linux Gaming Project has some tools of there own, to check the status of the repository.
+
+* archdiff - a tool to check the difference between the two architectures ( x86_64 and i686 ).
+* aurcmp  - check the difference between our repo and "AUR":http://aur.archlinux.org .
+* finddep - finds the deps of an package. 
+* gitcmp -  compares package versions between a "pacman":http://wiki.archlinux.org/index.php/pacman repo and a git repo.
+* namcaplist - a scripts that needs to be run in packages/ and returns an txt file with all the package issue's.
+* rebuildlist - a script to check for rebuilds against an new lib (libjpeg for example). 
+* addpkg  - a script to add packages to the repo automatically. (incomplete)
+* pkgfile - A tool to find out what package owns a file ( pacman -S pkgtools )
+* namcap - checks an PKGBUILD for errors.
