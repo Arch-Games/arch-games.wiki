@@ -1,4 +1,3 @@
-
 h3. About Git
 
 Git is distributed source code management system devised by Linus Torvalds and manages the Linux kernel as well as other projects. We use it here to maintain our PKGBUILDs
@@ -29,7 +28,7 @@ If you are a developer for the arch-games project, or a repository maintainer, h
 
 # Set up an account at "Github":http://www.github.com
 # Add an SSH public key
-# Send a message to [[Stythys]] so that you may be given commiting access
+# Send a message to [[Chris|http://scr.im/chris-kun]] so that you may be given commiting access
 
 h3. Setting up the git repository
 
