@@ -18,7 +18,7 @@ h2. Moving the Package to the Repo
 
 When the package works scp it to the server.
 
-bq. scp $package user@twilightlair.net:  ( needs new server )
+bq. scp $package user@archlinux-gaming.org:
 
 Move the package to the repo directory, where $arch is x86_64 or i686
 
