@@ -9,12 +9,12 @@ h3. Mirrorlist Package and Rankmirrors
 
 This is the preferred way to setup **[arch-games]** which keeps your mirror up-to-date through pacman. If you already have the repo enabled, just install **archgames-mirrorlist**. Otherwise get the package directly from http://pseudoform.org/arch-games/games/ and pacman -U it.
 
-_[arch-games]
-Include = /etc/pacman.d/archgames-mirrorlist_
+bq. [arch-games]
+Include = /etc/pacman.d/archgames-mirrorlist
 
 With python installed you can use rankmirrors to rank the mirrors by their connection and speed.
 
-_rankmirrors /etc/pacman.d/archgames-mirrorlist > /etc/pacman.d/archgames-rankmirror_
+bq. rankmirrors /etc/pacman.d/archgames-mirrorlist > /etc/pacman.d/archgames-rankmirror_
 
 You can also rerank them weekly per cronjob.
 
