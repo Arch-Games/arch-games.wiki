@@ -22,7 +22,7 @@ bq. scp $package user@archlinux-gaming.org:
 
 Move the package to the repo directory, where $arch is x86_64 or i686
 
-bq. ssh user@twilightlair.net
+bq. ssh user@archlinux.us
     mv $package /srv/files/arch/games/$arch
     cd /srv/files/arch/games/$arch
 
