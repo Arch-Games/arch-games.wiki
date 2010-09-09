@@ -25,11 +25,11 @@ If any of our mirrors are down, or out of date, tell us in the #archlinux-gaming
 
 h3. Active Mirrors
 
-http://pseudoform.org/arch-games/games/ (NÃ¼rnberg, Germany. Maintainer: svenstaro)
-http://repo.exigen.org/arch/games/ (DÃ¼sseldorf, Germany. Maintainer: s4msung)
-ftp://mirror.selfnet.de/arch-games/ (Stuttgart, Germany. Maintainer: hrist)
+* http://pseudoform.org/arch-games/games/ (NÃ¼rnberg, Germany. Maintainer: svenstaro)
+* http://repo.exigen.org/arch/games/ (DÃ¼sseldorf, Germany. Maintainer: s4msung)
+* ftp://mirror.selfnet.de/arch-games/ (Stuttgart, Germany. Maintainer: hrist)
 
 h3. Out-of-Date Mirrors
 
-http://ftp.fortunaty.net/ArchLinux/arch-games (maintainer: unknown)
-http://arch-games.ontheplayground.co.uk (maintainer: lenoblow)
+* http://ftp.fortunaty.net/ArchLinux/arch-games (maintainer: unknown)
+* http://arch-games.ontheplayground.co.uk (maintainer: lenoblow)
