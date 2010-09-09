@@ -1,3 +1,15 @@
-This is a forked repository. Have a look at
-            "Stythys's arch-games wiki":/Stythys/arch-games
-            for more information.
+h3. What is Arch-Games, and why use it?
+
+The Arch Linux Gaming Repository is a project which centralizes the AUR game packages. The benefits for the users:
+* Central repo for games.
+* No compiling.
+* Old orphaned packages are patched, fixed.
+* Bad PKGBUILDS are fixed.
+* More maintainers per package than on AUR, so issues are likely to be solved quicker.
+
+h3. More Links
+
+* [[Mirrors]]
+* [[Bug Reporting]]
+* [[Maintainer Guidelines]]
+* [[Git]]
