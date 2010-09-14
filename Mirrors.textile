@@ -20,8 +20,7 @@ You can also rerank them weekly per cronjob.
 
 h3. Mirror Status
 
-If any of our mirrors are down, or out of date, tell us in the #archlinux-gaming IRC channel or send an email to general@archlinux-gaming.org and we'll work on updating it.
-*NOTE: The mailing list is currently inactive, please use IRC*
+If any of our mirrors are down, or out of date, tell us in the #archlinux-gaming IRC channel or send an email to arch-games@lists.saikonet.org and we'll work on updating it.
 
 h3. Active Mirrors
 
