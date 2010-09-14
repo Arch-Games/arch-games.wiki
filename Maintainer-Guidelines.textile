@@ -23,8 +23,8 @@ bq. scp $package user@archlinux-gaming.org:
 Move the package to the repo directory, where $arch is x86_64 or i686
 
 bq. ssh user@archlinux.us
-    mv $package /srv/files/arch/games/$arch
-    cd /srv/files/arch/games/$arch
+    mv $package /srv/repo/$arch
+    cd /srv/repo/$arch
 
 Then add it to the repo
 
@@ -39,11 +39,11 @@ h2. -any packages
 The seperate any/ dir is for package that have `arch=(any)` in the PKGBUILD. Move the any package to the
 move the package to the `any` directory.
 
-bq. mv $package /srv/files/arch/games/any/
+bq. mv $package /srv/repo/any/
 
 then symlink the package to both architectures.
 
-bq. cd /srv/files/arch/games
+bq. cd /srv/repo
     cd i686;      ln -s ../any/$package $package
     cd ../x86_64; ln -s ../any/$package $package
 
@@ -56,7 +56,7 @@ h2. Removing a package completely from the repo
 
 cd to the repo location.
 
-bq. cd /srv/files/arch/games/$ARCH
+bq. cd /srv/repo/$ARCH
 
 run repo-remove from the database
 
