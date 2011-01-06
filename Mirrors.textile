@@ -3,7 +3,7 @@ h3. How-To
 To enable our repo, add a mirror to your **pacman.conf**. Here is an example, where $ARCH is **i686** or **x86_64**
 
 bq. [arch-games]
-Server = http://pseudoform.org/arch-games/games/$ARCH/
+Server = http://repo.exigen.org/arch/games/$ARCH/
 
 h3. Mirrorlist Package and Rankmirrors
 
@@ -24,7 +24,6 @@ If any of our mirrors are down, or out of date, tell us in the #archlinux-gaming
 
 h3. Active Mirrors
 
-* [[http://pseudoform.org/arch-games/games]] (Falkenstein, Germany. Maintainer: svenstaro)
 * [[http://repo.exigen.org/arch/games]] (Düsseldorf, Germany. Maintainer: s4msung)
 * [[ftp://mirror.selfnet.de/arch-games]] (Stuttgart, Germany. Maintainer: hrist)
 
