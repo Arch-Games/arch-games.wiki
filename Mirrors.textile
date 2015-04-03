@@ -24,7 +24,6 @@ If any of our mirrors are down, or out of date, tell us in the #archlinux-gaming
 
 h3. Active Mirrors
 
-* [[http://repo.exigen.org/arch/games]] (Düsseldorf, Germany. Maintainer: s4msung)
 * "ftp://mirror.selfnet.de/arch-games":http://bit.ly/gsHMNa (Stuttgart, Germany. Maintainer: hrist)
 
 h3. Out-of-Date Mirrors
